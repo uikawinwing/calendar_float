@@ -1,9 +1,12 @@
 node_modules
+<<<<<<< HEAD
 .worktrees/
 .pnpm-store/
 .codegraph/
 .codex/
 .cursor/rules/新增資料夾/
+=======
+>>>>>>> 1b7b314c0c8f51c5bc72d52b2e50e584f5af1588
 
 .DS_Store
 Thumbs.db
