@@ -18,10 +18,13 @@ declare module '*.md' {
   const content: string;
   export default content;
 }
+<<<<<<< HEAD
 declare module '*.txt' {
   const content: string;
   export default content;
 }
+=======
+>>>>>>> e0cca34b2292912ef0238c8c149d8408d776467e
 declare module '*.yaml' {
   const content: any;
   export default content;
